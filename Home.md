@@ -2,6 +2,10 @@
 - [[ChatGee]](https://woensug-choi.github.io/ChatGee/Introduction.html) 설치 : https://github.com/woensug-choi/ChatGee/releases/tag/v0.11.1
 - [[LM Studio]](https://github.com/olabi/ChatGee/wiki/LM-Studio) 설치 : https://lmstudio.ai/
 - ChatGee-0.11.1/venv_chatgee/lib/python3.10/site-packages/openai/__init__.py 에서 OPENAI_API_BASE 주소 수정
+
+[[OPENAI_API_BASE]](https://raw.githubusercontent.com/olabi/gpt/main/OPENAI_API_BASE.png)
 ![OPENAI_API_BASE](https://raw.githubusercontent.com/olabi/gpt/main/OPENAI_API_BASE.png)
+
+[[ChatGee]](https://raw.githubusercontent.com/olabi/gpt/main/chatgee.JPG)
 ![ChatGee](https://raw.githubusercontent.com/olabi/gpt/main/chatgee.JPG)
 ---
