@@ -1,5 +1,5 @@
 # OPENAI_API 대신 로컬 PC에서 비용 부담 없이 이용하는 방법
-[챗지 Release 0.11.1 버전](https://github.com/woensug-choi/ChatGee/releases/tag/v0.11.1), [LM Studio 0.2.16](https://lmstudio.ai/)을 기준으로 작성되었습니다.
+[챗지 Release 0.11.1](https://github.com/woensug-choi/ChatGee/releases/tag/v0.11.1), [LM Studio 0.2.16](https://lmstudio.ai/) 버전을 기준으로 작성되었습니다.
 - [[ChatGee]](https://woensug-choi.github.io/ChatGee/Introduction.html) 설치 : https://github.com/woensug-choi/ChatGee/releases/tag/v0.11.1
 - [[LM Studio]](https://github.com/olabi/ChatGee/wiki/LM-Studio) 설치 : https://lmstudio.ai/
 > - LM Studio에서 Gemma, Mistral, Phi, Llama, llava, Solar 등 다양한 모델 검색하여 다운로드 및 사용 가능(단, GPU VRAM 용량에 따라 제한)
