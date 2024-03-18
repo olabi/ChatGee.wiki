@@ -3,7 +3,9 @@
 - [[LM Studio]](https://github.com/olabi/ChatGee/wiki/LM-Studio) 설치 : https://lmstudio.ai/
 - ChatGee-0.11.1/venv_chatgee/lib/python3.10/site-packages/openai/__init__.py 에서 OPENAI_API_BASE 주소 수정
 
-[[OPENAI_API_BASE]](https://raw.githubusercontent.com/olabi/gpt/main/OPENAI_API_BASE.png)
+[[OPENAI_API_BASE]](https://raw.githubusercontent.com/olabi/gpt/main/OPENAI_API_BASE.png) : 
+api_base = os.environ.get("OPENAI_API_BASE", "https://api.openai.com/v1") 
+➡️ api_base = os.environ.get("OPENAI_API_BASE", "http://localhost:1234/v1")
 ![OPENAI_API_BASE](https://raw.githubusercontent.com/olabi/gpt/main/OPENAI_API_BASE.png)
 
 [[ChatGee]](https://raw.githubusercontent.com/olabi/gpt/main/chatgee.JPG)
