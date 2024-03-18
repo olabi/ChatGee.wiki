@@ -1,4 +1,4 @@
-# OPENAPI 대신 로컬 PC에서 비용 부담 없이 이용하는 방법
+# OPENAI_API 대신 로컬 PC에서 비용 부담 없이 이용하는 방법
 
 - LM Studio 설치 : https://lmstudio.ai/
 - venv_chatgee/lib/python3.10/site-packages/openai/__init__.py 에서 OPENAI_API_BASE 주소 수정
