@@ -14,5 +14,5 @@ api_base = os.environ.get("OPENAI_API_BASE", "https://api.openai.com/v1")
 
 [[ChatGee]](https://raw.githubusercontent.com/olabi/gpt/main/chatgee.JPG)
 ![ChatGee](https://raw.githubusercontent.com/olabi/gpt/main/chatgee.JPG)
-
+![lmstudio_mac](https://github.com/olabi/gpt/blob/main/chatgee_mac.png)
 ---
